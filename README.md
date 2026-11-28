@@ -24,14 +24,16 @@
   <a href="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2020_winner.png"><img src="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2020_winner.png" alt="2020 COCO Keypoint Challenge Winner Award" width="31.76%"></a>
 </p>
 
-### 🌱 My Repositories
+🤗 I’m an active open-source contributor working across four research areas.
 
-| Research Area | Repositories |
-| :--- | :--- |
-| **3D Vision & Generation** | [Open-DiffusionGS](https://github.com/caiyuanhao1998/Open-DiffusionGS) · [HDR-GS](https://github.com/caiyuanhao1998/HDR-GS) · [X-Gaussian](https://github.com/caiyuanhao1998/X-Gaussian) · [SAX-NeRF](https://github.com/caiyuanhao1998/SAX-NeRF) |
-| **Spectral Imaging** | [MST](https://github.com/caiyuanhao1998/MST) · [MST++](https://github.com/caiyuanhao1998/MST-plus-plus) · [BiSCI](https://github.com/caiyuanhao1998/BiSCI) |
-| **Image & Video Restoration** | [Retinexformer](https://github.com/caiyuanhao1998/Retinexformer) · [PNGAN](https://github.com/caiyuanhao1998/PNGAN) · [VR-Baseline](https://github.com/linjing7/VR-Baseline) · [Real-Fundus](https://github.com/dengzhuo-AI/Real-Fundus) |
-| **Human Pose Estimation** | [RSN](https://github.com/caiyuanhao1998/RSN) |
+<!-- Keep the image tags adjacent so all four fit on one line. -->
+<p align="center">
+  <img src="assets/research/3d-generation.gif" width="25%" alt="3D generation in a toy room"
+  ><img src="assets/research/video-generation.gif" width="25%" alt="Video generation teaser"
+  ><img src="assets/research/computational-imaging.gif" width="25%" alt="Four Retinexformer scenes with matched low-light and enhanced footage"
+  ><img src="assets/research/human-pose-estimation.gif" width="25%" alt="RSN human pose estimation across nine sports clips"><br>
+  <img src="assets/research/topics.svg" width="100%" height="34" alt="3D Generation · Video Generation · Computational Imaging · Human Pose Estimation">
+</p>
 
 <details>
 <summary>Paper titles, awards, and GitHub stats</summary>
