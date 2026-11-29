@@ -18,20 +18,23 @@
 
 <img src="assets/industry.svg" alt="🦾" height="18" align="absmiddle"> Product: Pre-training in <a href="https://seed.bytedance.com/en/seedream5_5"><img src="assets/bytedance.png" alt="ByteDance" height="16" align="absmiddle"></a> Seedream 5.5, RL Post-training in <a href="https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"><img src="assets/meta.svg" alt="Meta" height="16" align="absmiddle"></a> Muse Video, and Multi-modal Post-training in <a href="https://www.adobe.com/products/firefly/features/ai-video-generator.html"><img src="assets/adobe.png" alt="Adobe" height="16" align="absmiddle"></a> Firefly Video
 
-<p>
-  <a href="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2019_winner.png"><img src="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2019_winner.png" alt="2019 COCO Keypoint Challenge Winner Award" width="32.73%"></a>
-  <a href="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2019_best_paper.png"><img src="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2019_best_paper.png" alt="2019 COCO + Mapillary Best Paper Award" width="31.51%"></a>
-  <a href="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2020_winner.png"><img src="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2020_winner.png" alt="2020 COCO Keypoint Challenge Winner Award" width="31.76%"></a>
+<!-- The centered certificates span 99% to match the visible edges of the GIF row. -->
+<p align="center">
+  <a href="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2019_winner.png"><img src="assets/awards/2019-coco-winner.svg" alt="2019 COCO Keypoint Challenge Winner Award" width="32.422%"
+  ><img src="assets/research/gap.svg" width="1%" height="1" alt=""></a
+  ><a href="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2019_best_paper.png"><img src="assets/awards/2019-coco-best-paper.svg" alt="2019 COCO + Mapillary Best Paper Award" width="32.390%"
+  ><img src="assets/research/gap.svg" width="1%" height="1" alt=""></a
+  ><a href="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2020_winner.png"><img src="assets/awards/2020-coco-winner.svg" alt="2020 COCO Keypoint Challenge Winner Award" width="32.188%"></a>
 </p>
 
 🤗 I’m an active open-source contributor working across four research areas.
 
-<!-- Keep the image tags adjacent so all four fit on one line. -->
+<!-- Keep the links adjacent so all four GIFs fit on one line. -->
 <p align="center">
-  <img src="assets/research/3d-generation.gif" width="25%" alt="3D generation in a toy room"
-  ><img src="assets/research/video-generation.gif" width="25%" alt="Video generation teaser"
-  ><img src="assets/research/computational-imaging.gif" width="25%" alt="Four Retinexformer scenes with matched low-light and enhanced footage"
-  ><img src="assets/research/human-pose-estimation.gif" width="25%" alt="RSN human pose estimation across nine sports clips"><br>
+  <a href="assets/research/3d-generation.mp4" title="3D Generation in HD"><img src="assets/research/3d-generation.gif" width="25%" alt="3D generation in a toy room with a magic light sweep"></a
+  ><a href="assets/research/video-generation.mp4" title="Video Generation in HD"><img src="assets/research/video-generation.gif" width="25%" alt="Video generation teaser"></a
+  ><a href="assets/research/computational-imaging.mp4" title="Computational Imaging in HD"><img src="assets/research/computational-imaging.gif" width="25%" alt="Four Retinexformer scenes that pause for a low-light to enhanced wipe"></a
+  ><a href="assets/research/human-pose-estimation.mp4" title="Human Pose Estimation in HD"><img src="assets/research/human-pose-estimation.gif" width="25%" alt="RSN human pose estimation across nine sports clips"></a><br>
   <img src="assets/research/topics.svg" width="100%" height="34" alt="3D Generation · Video Generation · Computational Imaging · Human Pose Estimation">
 </p>
 
