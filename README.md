@@ -27,7 +27,7 @@
   ><a href="https://raw.githubusercontent.com/caiyuanhao1998/RSN/master/figures/2020_winner.png"><img src="assets/awards/2020-coco-winner.svg" alt="2020 COCO Keypoint Challenge Winner Award" width="32.188%"></a>
 </p>
 
-🤗 I’m an active open-source contributor working across four research areas.
+🤗 I’m an active open-source contributor working across visual imaging, understanding, and generation.
 
 <!-- Keep the links adjacent so all four GIFs fit on one line. -->
 <p align="center">
@@ -39,7 +39,7 @@
 </p>
 
 <details>
-<summary>Paper titles, awards, and GitHub stats</summary>
+<summary>Unfold to check the open-sourced projects of my first-authored papers</summary>
 
 |   Topic   |     Title     |    Badge  |
 |:---:|:------:|             :--------------------------:                     |
