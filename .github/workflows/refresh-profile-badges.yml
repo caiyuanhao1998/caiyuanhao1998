@@ -28,16 +28,16 @@ jobs:
           fetch-depth: 0
       - name: Fetch valid badge snapshots
         env:
-          REFRESH_STARS: ${{ github.event.schedule == '17 0,12 * * *' || (github.event_name == 'workflow_dispatch' && !inputs.scholar_only) }}
+          REFRESH_ALL: ${{ github.event.schedule == '17 0,12 * * *' || (github.event_name == 'workflow_dispatch' && !inputs.scholar_only) }}
         run: |
-          if [ "$REFRESH_STARS" = true ]; then
+          if [ "$REFRESH_ALL" = true ]; then
             python3 scripts/refresh_badges.py
           else
             python3 scripts/refresh_badges.py --scholar-only
           fi
       - name: Publish changed badges
         run: |
-          git add -- assets/google-scholar-citations.svg assets/github-stars.svg
+          git add -- assets/google-scholar-citations.svg assets/github-stars.svg assets/hugging-face-downloads-d3ab32.svg
           if git diff --cached --quiet; then
             exit 0
           fi

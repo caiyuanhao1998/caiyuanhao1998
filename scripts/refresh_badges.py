@@ -1,7 +1,8 @@
-"""Refresh local copies of the profile's two dynamic badges."""
+"""Refresh local copies of the profile's dynamic badges."""
 
 from argparse import ArgumentParser
 from http.client import HTTPException
+import json
 from pathlib import Path
 import re
 from urllib.parse import urlencode
@@ -67,11 +68,58 @@ def refresh(filename, url, label_pattern):
     return True
 
 
+def hugging_face_downloads(repo_type):
+    url = f"https://huggingface.co/api/{repo_type}?author=CaiYuanhao&expand=downloadsAllTime&limit=100"
+    counts = {}
+    while url:
+        with urlopen(url, timeout=20) as response:
+            repos = json.load(response)
+            if not isinstance(repos, list):
+                raise ValueError("Expected a Hugging Face repository list")
+            for repo in repos:
+                count = repo["downloadsAllTime"]
+                if type(count) is not int or count < 0:
+                    raise ValueError(f"Invalid download count for {repo['id']}")
+                counts[repo["id"]] = count
+            next_page = re.search(r'<([^>]+)>;\s*rel="next"', response.headers.get("Link", ""))
+            url = next_page.group(1) if next_page else None
+    return sum(counts.values())
+
+
+def refresh_hugging_face():
+    path = ASSETS / "hugging-face-downloads-d3ab32.svg"
+    try:
+        total = hugging_face_downloads("models") + hugging_face_downloads("datasets")
+        label = f"🤗 Hugging Face: {total:,} downloads"
+        display = f"{total / 1000:.0f}k" if total >= 1000 else str(total)
+        tree = ElementTree.parse(path)
+        root = tree.getroot()
+        ns = {"svg": "http://www.w3.org/2000/svg"}
+        root.set("aria-label", label)
+        root.find("svg:title", ns).text = label
+        for node in root.findall(".//svg:text", ns):
+            if node.text and node.text.endswith(" downloads"):
+                node.text = f"{display} downloads"
+        ElementTree.register_namespace("", ns["svg"])
+        content = ElementTree.tostring(root, encoding="utf-8") + b"\n"
+    except (OSError, HTTPException, ValueError, KeyError, TypeError, ElementTree.ParseError) as error:
+        print(f"::warning title=Hugging Face badge refresh failed::{error}")
+        return path.is_file()
+    if path.read_bytes() != content:
+        temporary = path.with_suffix(".tmp")
+        temporary.write_bytes(content)
+        temporary.replace(path)
+    print(label)
+    return True
+
+
 def main(scholar_only=False):
     selected = BADGES[:1] if scholar_only else BADGES
     results = [refresh(*badge) for badge in selected]
+    if not scholar_only:
+        results.append(refresh_hugging_face())
     if not all(results):
-        raise SystemExit("A badge could not be fetched and has no saved copy.")
+        raise SystemExit("Profile badge refresh failed.")
 
 
 if __name__ == "__main__":
