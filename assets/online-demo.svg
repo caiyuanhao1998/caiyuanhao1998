@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="20" viewBox="0 0 90 20" role="img" aria-label="Online Demo">
+  <title>Online Demo</title>
+  <linearGradient id="shade" x2="0" y2="100%">
+    <stop stop-color="#fff" stop-opacity=".08"/>
+    <stop offset="1" stop-opacity=".08"/>
+  </linearGradient>
+  <clipPath id="corners"><rect width="90" height="20" rx="3"/></clipPath>
+  <g clip-path="url(#corners)">
+    <rect width="52" height="20" fill="#50545a"/>
+    <rect x="52" width="38" height="20" fill="#a36f01"/>
+    <rect width="90" height="20" fill="url(#shade)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-rendering="geometricPrecision">
+    <text x="9.5" y="14" font-size="12">🤗</text>
+    <text x="33" y="14" font-size="11">Online</text>
+    <text x="71" y="14">Demo</text>
+  </g>
+</svg>
